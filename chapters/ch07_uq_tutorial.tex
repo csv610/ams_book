@@ -18,7 +18,7 @@ Uncertainty Quantification (UQ) provides a systematic framework for characterizi
 %==============================================================================
 \section{Introduction: Why Quantify Uncertainty?}
 
-\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}\n
+\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}
 \label{sec:uq:intro}
 
 Mathematical models have imperfections:
@@ -107,7 +107,8 @@ For nonlinear/high-dimensional systems, use \textbf{Ensemble Kalman Filter (EnKF
     \item $\bm{K}$ estimated from ensemble covariance
 \end{enumerate}
 
-\begin{lstlisting}[style=julia,caption=Ensemble Kalman Filter] \cite{chen2025uq}
+\cite{chen2025uq}
+\begin{lstlisting}[style=julia,caption=Ensemble Kalman Filter]
 using LinearAlgebra, Statistics, Random
 
 function enkf_update(ensemble::Matrix, H, y, R)

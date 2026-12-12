@@ -18,7 +18,7 @@ Symmetry is everywhere in science: molecular structures, physical laws, images. 
 %==============================================================================
 \section{Introduction: Why Symmetry Matters}
 
-\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}\n
+\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}
 \label{sec:eq:intro}
 
 A molecule rotated in space is the \emph{same} molecule. A cat translated in an image is the same cat. The laws of physics are translation/rotation invariant. Yet a standard CNN must \emph{learn} translation invariance from data---a waste of parameters and samples.
@@ -130,7 +130,8 @@ This is the architecture behind \textbf{NequiP}, \textbf{MACE}, \textbf{SE(3)\in
 \section{Code: Implementing an Equivariant Layer}
 \label{sec:eq:code}
 
-\begin{lstlisting}[style=python,caption=SO(2)-equivariant convolution using steerable filters] \cite{lim2023equivariant}
+\cite{lim2023equivariant}
+\begin{lstlisting}[style=python,caption=SO(2)-equivariant convolution using steerable filters]
 import torch
 import torch.nn as nn
 import torch.nn.functional as F

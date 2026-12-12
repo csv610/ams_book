@@ -18,7 +18,7 @@ This chapter develops a geometric theory of deep ReLU \index{ReLU networks}netwo
 %==============================================================================
 \section{Introduction: The Black Box Problem}
 
-\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}\n
+\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}
 \label{sec:dl:intro}
 
 Deep networks work astonishingly well but remain poorly understood. The standard view: black boxes optimized by SGD. This chapter proposes a \textbf{white-box} view:
@@ -171,7 +171,8 @@ fair_images = G(debiased_latents)
 \section{Code: Affine Spline Layer}
 \label{sec:dl:code}
 
-\begin{lstlisting}[style=julia,caption=Exact affine spline representation of a ReLU layer] \cite{balestriero2025geometry}
+\cite{balestriero2025geometry}
+\begin{lstlisting}[style=julia,caption=Exact affine spline representation of a ReLU layer]
 using LinearAlgebra, SparseArrays
 
 struct AffineSplineLayer

@@ -18,7 +18,7 @@ Cyber defense requires detecting anomalies in massive, heterogeneous data stream
 %==============================================================================
 \section{Introduction: Why Mathematics for Cyber?}
 
-\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}\n
+\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}
 \label{sec:cyber:intro} \cite{emanuello2022cyber}
 
 Cyber attacks are not single events but \emph{campaigns}: multi-phase, adaptive, stealthy. Defenders face:
@@ -82,7 +82,8 @@ loss $= \|\bm{x} - \hat{\bm{x}}\|^2$. The bottleneck $\bm{z}$ learns a compresse
 A deep AE with linear activations learns the PCA subspace. With nonlinearities, it learns a \emph{nonlinear manifold} of normal data.
 \end{theorem}
 
-\begin{lstlisting}[style=python,caption=Autoencoder for log anomaly detection] \cite{emanuello2022cyber}
+\cite{emanuello2022cyber}
+\begin{lstlisting}[style=python,caption=Autoencoder for log anomaly detection]
 import torch
 import torch.nn as nn
 
@@ -146,7 +147,8 @@ Detection is not enough; must \emph{respond}. Formulate as \textbf{Markov Decisi
 
 Learn policy $\pi(a|s)$ via \textbf{Deep Q-Network (DQN)} or \textbf{Proximal Policy Optimization (PPO)}.
 
-\begin{lstlisting}[style=python,caption=RL environment for cyber response] \cite{emanuello2022cyber}
+\cite{emanuello2022cyber}
+\begin{lstlisting}[style=python,caption=RL environment for cyber response]
 import gymnasium as gym
 import numpy as np
 

@@ -18,7 +18,7 @@ The Global Positioning System (GPS) \index{GPS (global positioning)}solves a sys
 %==============================================================================
 \section{Introduction: The Problem}
 
-\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}\n
+\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}
 \label{sec:gps:intro}
 
 Your phone receives signals from GPS satellites. Each satellite $i$ broadcasts: \cite{boutin2025gps}
@@ -140,7 +140,8 @@ Real measurements have noise. The linearized system $\bm{A}\bm{X} = \bm{\sigma}$
 
 Satellite positions are known much more accurately than apparent flight times. So invert the submatrix $\bm{A}_1$ obtained by deleting the \emph{first} column (the $\bm{s}_i$ terms), rather than the last column (Bancroft\index{Bancroft algorithm}'s method), \cite{bancroft1985algebraic}.
 
-\begin{lstlisting}[style=julia,caption=GPS solver with noise] \cite{boutin2025gps}
+\cite{boutin2025gps}
+\begin{lstlisting}[style=julia,caption=GPS solver with noise]
 using LinearAlgebra, Statistics
 
 function solve_gps(sat_positions::Matrix, tau::Vector; weights=nothing)

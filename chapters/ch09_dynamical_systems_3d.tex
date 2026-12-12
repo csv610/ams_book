@@ -18,7 +18,7 @@ Stable and unstable manifolds organize the long-term behavior of dynamical syste
 %==============================================================================
 \section{Introduction: Why Print Manifolds?}
 
-\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}\n
+\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}
 \label{sec:3dp:intro}
 
 Consider the Lorenz \index{Lorenz system}system: \cite{bishop2026printing}
@@ -100,7 +100,8 @@ The local parameterization $P$ is accurate only near $\bm{x}^*$ (radius $\sim$ c
     \item Use \textbf{shadowing} or \textbf{manifold continuation} (e.g., \texttt{MATCONT}, \texttt{COCO}) for bifurcations, \cite{cabre2003parameterization}.
 \end{enumerate}
 
-\begin{lstlisting}[style=julia,caption=Global manifold extension] \cite{cabre2003parameterization}
+\cite{cabre2003parameterization}
+\begin{lstlisting}[style=julia,caption=Global manifold extension]
 using DifferentialEquations, LinearAlgebra
 
 function extend_manifold(P, theta_boundary, f, tspan; dt=0.01) \cite{cabre2003parameterization}

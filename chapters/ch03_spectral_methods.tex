@@ -18,7 +18,7 @@ Eigenvalues and eigenvectors are the hidden skeleton of networked systems. This 
 %==============================================================================
 \section{Introduction: Why Spectral Methods?}
 
-\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}\n
+\noindent\textit{Mathematical notation follows standard conventions. Key terms are defined in the glossary.}
 \label{sec:spec:intro}
 
 In microeconomics, agents interact: consumers learn from neighbors, firms compete on networks, banks lend to each other. These interactions are encoded in \textbf{matrices}. The spectral properties of these matrices---especially the dominant eigenvalue and eigenvector---determine the system's long-run behavior, \cite{golub2026spectral}.
@@ -120,7 +120,8 @@ Policy insight: if a regulator wants to improve information aggregation, they sh
 \section{Code: Spectral Analysis of Networks}
 \label{sec:spec:code}
 
-\begin{lstlisting}[style=julia,caption=Network spectral analysis] \cite{golub2026spectral}
+\cite{golub2026spectral}
+\begin{lstlisting}[style=julia,caption=Network spectral analysis]
 using LinearAlgebra, SparseArrays, LightGraphs
 using Statistics
 
